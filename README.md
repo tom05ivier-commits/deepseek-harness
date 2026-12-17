@@ -1,3 +1,4 @@
+copyright Tomi vier owner CEO 
 # DeepSeek Harness
 
 English | [中文](README.zh.md)
